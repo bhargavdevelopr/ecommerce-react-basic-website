@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { getProductById } from "../data/products";
+import { getProductById } from "../data/products.js";
 import { useCart } from "../context/CartProvider.jsx";
 
 export default function ProductDetails() {

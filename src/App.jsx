@@ -4,7 +4,7 @@ import Auth from "./pages/Auth";
 import Checkout from "./pages/Checkout";
 import Navbar from "./components/Navbar";
 import AuthProvider from "./context/AuthProvider";
-import ProductDetails from "./pages/productDetails";
+import ProductDetails from "./pages/ProductDetails";
 import CartProvider from "./context/CartProvider";
 
 import "./App.css";
